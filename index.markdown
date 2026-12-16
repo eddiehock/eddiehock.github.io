@@ -10,7 +10,7 @@ I'm a fourth-year grad student and PhD candidate in the Department of Sociology 
 <br>
 <br> 
 
-The blurb version of academic Eddie is "a general sociologist interested in reinterpreting unresolved theoretical problems, particularly those pertaining to how dynamic social context shapes the consequences of social action, using unconventional and imaginative data and methods." I founded the department's Epistemology Working Group, I'm part of the UW Science, Technology, and Society Studies Certificate Program, and I am a recipient of the Hanauer Fellowship Award for Excellence in Western Civilization for 2026-2027. My first academic publication, a sole-authored article where I use data from college football to interrogate the persistently "slippery" sociological concept of agency, is forthcoming at _Theory and Social Inquiry_.
+The blurb version of academic Eddie is "a general sociologist interested in reinterpreting unresolved theoretical problems, particularly those pertaining to how dynamic social context shapes the consequences of social action, using unconventional and imaginative data and methods." I founded the department's Epistemology Working Group, I'm part of the UW Science, Technology, and Society Studies Certificate Program, and I am a recipient of the Hanauer Fellowship Award for Excellence in Western Civilization for 2026-2027. My first academic publication, a sole-authored article where I use data from college football to interrogate the persistently "slippery" sociological concept of agency, is newly published at _Theory and Social Inquiry_.
 <br>
 <br>
 
