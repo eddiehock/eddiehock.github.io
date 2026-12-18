@@ -3,4 +3,16 @@ layout: page
 title: "Blog"
 permalink: /blog/
 ---
-I'm going to start a blog talking about my research, my experience in graduate school and on the job market, a novel I'm writing, and anything I find sociologically interesting. Stay tuned to this page for updates! In fact, bookmark it! As fast as possible! You don't want to miss this!
+This is the hosting page for my blog, where I post personal writing! I am trying to contribute to this more often (aiming for once a week once football season ends).
+
+{% for post in site.posts %}
+
+<h3>
+  <a href="{{ post.url | relative_url }}">
+    {{ post.title }}
+  </a>
+</h3>
+
+<small>{{ post.date | date: "%B %-d, %Y" }}</small>
+
+{% endfor %}
